@@ -3,4 +3,4 @@
 /// The anon key is public by design; Row-Level Security in the database protects the data.
 const supabaseUrl = String.fromEnvironment('SUPABASE_URL');
 const supabaseAnonKey = String.fromEnvironment('SUPABASE_ANON_KEY');
-const webAppUrl = String.fromEnvironment('WEB_URL', defaultValue: 'https://sociohub.vercel.app');
+const webAppUrl = String.fromEnvironment('WEB_URL', defaultValue: 'https://socio-hub-eight.vercel.app');

@@ -32,7 +32,7 @@ Roles: `admin`, `committee`, `resident`, `guard`, `staff`. Every rule is enforce
 1. Create a project at [supabase.com](https://supabase.com/dashboard).
 2. **SQL Editor** → run these files in order:
    `supabase/migrations/0001_schema.sql`, `0002_logic_and_security.sql`, `0003_demo_seed.sql`.
-3. **Authentication → URL configuration**: set Site URL to your web URL (e.g. `https://sociohub.vercel.app`).
+3. **Authentication → URL configuration**: set Site URL to your web URL (e.g. `https://socio-hub-eight.vercel.app`).
    For quick testing you can turn off “Confirm email” under Authentication → Providers → Email.
 4. **Project Settings → API**: copy the Project URL and the anon / publishable key.
 

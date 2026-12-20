@@ -38,7 +38,7 @@ jobs:
           flutter build apk --release
           --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }}
           --dart-define=SUPABASE_ANON_KEY=${{ secrets.SUPABASE_ANON_KEY }}
-          --dart-define=WEB_URL=${{ vars.WEB_URL || 'https://sociohub.vercel.app' }}
+          --dart-define=WEB_URL=${{ vars.WEB_URL || 'https://socio-hub-eight.vercel.app' }}
 
       - run: mv build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/SocioHub.apk
 

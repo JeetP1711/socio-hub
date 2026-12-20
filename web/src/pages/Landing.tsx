@@ -230,7 +230,7 @@ function AppSection() {
               { i: Lock, t: 'Same secure sign-in, your data stays private' },
             ].map((x) => <li key={x.t} className="flex items-center gap-3 text-zinc-300"><x.i className="size-4 text-brand-400" />{x.t}</li>)}
           </ul>
-          <a href={import.meta.env.VITE_APK_URL ?? 'https://github.com/JeetP1711/socio-hub/releases/latest'} className="mt-9 inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3.5 text-sm font-semibold text-ink-950 transition hover:bg-zinc-200">
+          <a href={import.meta.env.VITE_APK_URL ?? 'https://github.com/JeetP1711/socio-hub/releases/latest/download/SocioHub.apk'} className="mt-9 inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3.5 text-sm font-semibold text-ink-950 transition hover:bg-zinc-200">
             <Smartphone className="size-4" /> Download APK
           </a>
         </AnimatedContent>
