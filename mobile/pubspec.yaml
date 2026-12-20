@@ -1,0 +1,26 @@
+name: sociohub
+description: "SocioHub — housing society management. Same live Supabase database as the web app."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.0
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+  intl: ^0.20.0
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.3.0
+  fl_chart: ^0.69.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
