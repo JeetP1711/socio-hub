@@ -45,7 +45,7 @@ npm install
 npm run dev               # http://localhost:5173
 ```
 
-Deploy on **Vercel**: import the repo, set **Root Directory = `web`**, add the two `VITE_…` env vars. `vercel.json` already handles SPA routing.
+Deploy on **Vercel**: import the repo and add the two `VITE_…` env vars. The root `vercel.json` builds `web/` and handles SPA routing, so no Root Directory change is needed.
 
 First run: sign up → **Create a society** → on the dashboard press **Load demo data** to see every screen filled in (72 flats, 6 months of bills and payments, complaints, visitors, polls…). Use a fresh society for real data.
 
