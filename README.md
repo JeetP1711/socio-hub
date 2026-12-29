@@ -1,5 +1,13 @@
 # SocioHub
 
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**[Open the web app](https://socio-hub-eight.vercel.app)** · **[Download for Android](https://github.com/JeetP1711/socio-hub/releases/latest)**
+
 Housing society management on **web + Android**, backed by one real-time Supabase (Postgres) database.
 Change something on the web dashboard and every phone updates within a second, and the other way round.
 
@@ -69,3 +77,7 @@ Both apps subscribe to Supabase Realtime (`postgres_changes`) filtered by `socie
 ## Credits
 
 Animations in `web/src/components/reactbits` are from [React Bits](https://reactbits.dev) by David Haz (MIT + Commons Clause). The 3D scene uses three.js via React Three Fiber.
+
+---
+
+Built by [Jeet Patel](https://github.com/JeetP1711)
